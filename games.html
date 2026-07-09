@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>游戏推荐 - GameWorld</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: "微软雅黑", sans-serif; background: #1a1a2e; color: #fff; }
+        a { text-decoration: none; color: #fff; }
+        .nav { background: #16213e; padding: 15px 0; }
+        .nav-container { width: 80%; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 24px; font-weight: bold; color: #e94560; }
+        .nav-links { display: flex; gap: 30px; }
+        .nav-links a:hover { color: #e94560; transition: 0.3s; }
+        .section { width: 80%; margin: 40px auto; }
+        .section-title { font-size: 28px; margin-bottom: 20px; color: #e94560; border-left: 4px solid #e94560; padding-left: 10px; }
+        .game-detail { background: #0f3460; padding: 20px; border-radius: 8px; margin-bottom: 20px; }
+        .game-detail h3 { color: #e94560; margin-bottom: 10px; }
+        .game-detail p { line-height: 1.6; margin-bottom: 15px; color: #ddd; }
+        video, audio { width: 100%; border-radius: 4px; margin: 10px 0; }
+        footer { background: #16213e; padding: 20px 0; text-align: center; color: #aaa; margin-top: 40px; }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="logo">GameWorld</div>
+            <div class="nav-links">
+                <a href="index.html">首页</a>
+                <a href="news.html">游戏资讯</a>
+                <a href="games.html">游戏推荐</a>
+                <a href="contact.html">留言反馈</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 游戏详情 -->
+    <div class="section">
+        <h2 class="section-title">热门游戏详情</h2>
+        <div class="game-detail">
+            <h3>原神</h3>
+            <p>《原神》是米哈游开发的开放世界冒险游戏，玩家将扮演旅行者，在提瓦特大陆展开冒险。</p>
+          <h4>游戏宣传视频</h4>
+          <video poster="64b46aae4c1a0e4e05cdce748d36fc5.jpg" controls="controls" >
+            <source src="396de13c1ffc61c3f47a72f77d00c6be.mp4" type="video/mp4">
+          </video>
+           
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer>
+        <p>© 2026 GameWorld 游戏资讯站</p>
+    </footer>
+</body>
+</html>
